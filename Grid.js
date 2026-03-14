@@ -28,8 +28,22 @@ class Grid {
     //Goal
     this.grid[0][width-1] = "👱‍♀️" 
 
-    console.log(this.grid);
+    this.renderGrid()
+  }
+
+
+  renderGrid(){
+    for (let row of this.grid){
+        let thisRow = ""
+        for (let col of row){
+            thisRow = thisRow + "\t" + col
+        }
+        console.log(thisRow)
+    }
+
+    
   }
 }
 
 new Grid(5, 5);
+
